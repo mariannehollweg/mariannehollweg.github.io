@@ -358,5 +358,15 @@
   "permalink": "https://www.instagram.com/reel/Dgk5xMDAKsc/",
   "zeit": "2026-12-05T18:17:15+0000",
   "erfasst": "2026-12-05T19:17:30"
+ },
+ "2026-12-06_gratisfall_7": {
+  "status": "veroeffentlicht",
+  "typ": "REELS",
+  "plan_nr": "GF7",
+  "quelle": "reel_fall.py (Fall 7) + ton3.py (Pixabay „Motivational“ ab 2.32 s, 20 s)",
+  "media_id": "18185293396449435",
+  "permalink": "https://www.instagram.com/reel/DgnDarrhHIJ/",
+  "zeit": "2026-12-06T14:20:02+0000",
+  "erfasst": "2026-12-06T15:20:15"
  }
 }
