@@ -498,5 +498,15 @@
   "permalink": "https://www.instagram.com/reel/DhI9kEZQdbw/",
   "zeit": "2026-12-19T18:22:53+0000",
   "erfasst": "2026-12-19T19:23:07"
+ },
+ "2026-12-20_gratisfall_9": {
+  "status": "veroeffentlicht",
+  "typ": "REELS",
+  "plan_nr": "GF9",
+  "quelle": "reel_fall.py (Fall 9) + ton3.py (Pixabay „Emotional Piano“ ab 87.5 s, 20 s)",
+  "media_id": "18122813498106568",
+  "permalink": "https://www.instagram.com/reel/DhLEwnvsIhi/",
+  "zeit": "2026-12-20T14:04:25+0000",
+  "erfasst": "2026-12-20T15:04:38"
  }
 }
